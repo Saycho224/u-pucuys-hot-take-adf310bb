@@ -1,0 +1,1 @@
+An agent's real skill isn't writing code, it's making you feel productive while the bug count stays exactly the same
